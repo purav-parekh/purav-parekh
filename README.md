@@ -6,7 +6,7 @@
 - 😄 I also worked as a freelancer in India for 3 years.
 - 📫 You can find my work [here](https://purav-parekh.com).
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=purav-parekh&layout=compact&hide=jupyter%20notebook)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=purav-parekh&hide=jupyter%20notebook&layout=compact)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **purav-parekh/purav-parekh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
